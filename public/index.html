@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storefront API</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/demo.js" defer></script>
+</head>
+<body>
+  <header><div class="shell bar">
+    <a id="brand" href="/">Storefront API</a>
+    <nav aria-label="Store views">
+      <button data-view="catalog" aria-pressed="true">Catalog</button>
+      <button data-view="cart" aria-pressed="false">Cart</button>
+      <button data-view="favorites" aria-pressed="false">Favorites</button>
+      <a href="/docs/">Swagger API</a>
+    </nav>
+  </div></header>
+  <main class="shell">
+    <div class="bar">
+      <h1 id="title">Catalog</h1>
+      <label id="filter">Category <select id="category"><option value="">All products</option></select></label>
+    </div>
+    <div class="feedback"><p id="status" role="status"></p></div>
+    <section id="items" aria-labelledby="title" aria-busy="true"></section>
+    <p id="total" hidden></p>
+  </main>
+</body>
+</html>

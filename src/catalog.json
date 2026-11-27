@@ -1,0 +1,65 @@
+[
+  {
+    "sku": "EL-01",
+    "name": "Focus Desk Lamp",
+    "category": "electronics",
+    "description": "A compact reading lamp with three brightness levels.",
+    "pricePaise": 149900
+  },
+  {
+    "sku": "EL-02",
+    "name": "Pocket Power Bank",
+    "category": "electronics",
+    "description": "A 10,000 mAh power bank for commuting and travel.",
+    "pricePaise": 189900
+  },
+  {
+    "sku": "EL-03",
+    "name": "Tempo Wireless Mouse",
+    "category": "electronics",
+    "description": "A quiet-click wireless mouse with an adjustable pointer speed.",
+    "pricePaise": 89900
+  },
+  {
+    "sku": "HM-01",
+    "name": "Everyday Ceramic Mug",
+    "category": "home-living",
+    "description": "A 350 ml stoneware mug with a wide handle.",
+    "pricePaise": 44900
+  },
+  {
+    "sku": "HM-02",
+    "name": "Coast Cotton Throw",
+    "category": "home-living",
+    "description": "A woven cotton throw for a chair or sofa.",
+    "pricePaise": 139900
+  },
+  {
+    "sku": "HM-03",
+    "name": "Pebble Desk Tray",
+    "category": "home-living",
+    "description": "A compact tray for keys, pens and small accessories.",
+    "pricePaise": 54900
+  },
+  {
+    "sku": "TR-01",
+    "name": "Trail Daypack",
+    "category": "travel",
+    "description": "A lightweight 18 litre backpack with a separate bottle pocket.",
+    "pricePaise": 169900
+  },
+  {
+    "sku": "TR-02",
+    "name": "Loop Travel Pouch",
+    "category": "travel",
+    "description": "A zip pouch for cables and everyday travel items.",
+    "pricePaise": 64900
+  },
+  {
+    "sku": "TR-03",
+    "name": "Ridge Steel Bottle",
+    "category": "travel",
+    "description": "A 650 ml stainless steel bottle with a carry loop.",
+    "pricePaise": 79900
+  }
+]

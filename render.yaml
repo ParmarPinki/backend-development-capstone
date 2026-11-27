@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: storefront-capstone-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: PROJECT_NAME
+        sync: false
+      - key: SEED_CATALOG
+        value: "true"
