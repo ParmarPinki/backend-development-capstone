@@ -2,6 +2,17 @@
 
 AlmaBetter Module 4 Capstone Project — Backend Development. This REST API stores a product catalog and keeps separate shopping carts and favorites for each guest. The included browser demo makes the complete workflow testable from one URL.
 
+## Live deployment
+
+- [Live application](https://backend-development-capstone.onrender.com)
+- [Swagger API documentation](https://backend-development-capstone.onrender.com/docs/)
+- [Health check](https://backend-development-capstone.onrender.com/health)
+
+## Project documentation
+
+- [Architecture diagram](docs/architecture-diagram.png)
+- [Database design document](docs/database-design.pdf)
+
 ## Run locally
 
 Use Node.js 24 and either Docker Desktop, a running MongoDB Community server, or an Atlas connection string.
@@ -41,6 +52,8 @@ Validation errors, missing credentials, missing data, oversized bodies, unsuppor
 
 ## Architecture and data
 
+![Storefront API architecture](docs/architecture-diagram.png)
+
 - `index.js` validates runtime configuration, connects to MongoDB, initializes indexes, optionally seeds the catalog, and starts HTTP. `app.js` configures Express request handling and can be imported by tests independently.
 - `src/routes.js` maps HTTP verbs and paths to middleware and controllers. The controllers query models and build explicit response objects. Middleware owns request IDs, logging, session checks, input allowlists, and error formatting.
 - The Product collection uses a unique SKU, a category, a name, a description, and a price in integer paise. The category and name indexes align with the catalog's filter and sort.
@@ -54,7 +67,9 @@ Run `npm test`. The tests use a temporary real MongoDB server through MongoDB Me
 
 The tests cover catalog filtering, seed idempotence, cart persistence, parallel additions, favorite removal, guest isolation, malformed input, stale and invalid guest tokens, rate limits, Swagger validity, and the health endpoint. The included GitHub Actions workflow runs the same suite after pushes and on pull requests.
 
-## Deploy on Render
+## Deployment on Render
+
+The production service is available at [backend-development-capstone.onrender.com](https://backend-development-capstone.onrender.com).
 
 1. Push the project root and lockfile to a **public** GitHub repository. The included ignore rules exclude local dependencies and secrets.
 2. Create an Atlas database user with read/write permission on the app database. Allow the Render service's outbound IP ranges in Atlas Network Access and use the Atlas Node.js connection URI. Store it in the host's environment settings.
@@ -63,4 +78,3 @@ The tests cover catalog filtering, seed idempotence, cart persistence, parallel 
 
 Official references — [Render Express quickstart](https://render.com/docs/deploy-node-express-app), [MongoDB Atlas connection guide](https://www.mongodb.com/docs/atlas/driver-connection/), and [Swagger OpenAPI guide](https://swagger.io/docs/specification/v3_0/about/).
 
-See [the recording guide](docs/VIDEO-GUIDE.md) for the 16-minute walkthrough and [the submission draft](docs/SUBMISSION-DRAFT.md) for the text to paste into AlmaBetter's template.
